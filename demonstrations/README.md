@@ -1,18 +1,17 @@
-# Demonstrations
+# Global Business Intelligence Demonstrations
 
-This folder contains public-facing demonstrations and supporting material for selected technical projects.
+This folder contains screenshots of the Global Business Intelligence (GBI) platform in use.
 
-## Global Business Intelligence
+## ChatGPT integration through MCP
 
-The screenshots below show two ways to interact with the GBI platform:
+ChatGPT uses the connected GBI MCP server to search company records and retrieve information from the GBI database.
 
-- **ChatGPT + MCP:** ChatGPT uses the connected GBI MCP server to search company records and retrieve company information.
-- **Web interface:** The GBI web application searches the same database through its MCP-backed capabilities.
+![ChatGPT MCP integration](gbi-chatgpt-mcp-demo.webp)
 
-![ChatGPT MCP integration](../images/gbi-chatgpt-mcp-demo.webp)
+## GBI web interface
 
-![GBI web interface](../images/gbi-web-interface-demo.webp)
+The web application provides a browser-based interface for searching companies and people through the platform's existing MCP-backed capabilities.
 
-The example uses synthetic demonstration data.
+![GBI web interface](gbi-web-interface-demo.webp)
 
-Demonstrations should not expose customer or personal information, API keys, passwords, tokens, connection strings, private endpoints, infrastructure details, proprietary source code or commercially sensitive material.
+The screenshots use synthetic demonstration data. No customer records, credentials or private configuration are shown.
