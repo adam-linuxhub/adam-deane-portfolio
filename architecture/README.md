@@ -1,7 +1,11 @@
 # Architecture
 
-This folder documents the architecture and integration concepts explored in the portfolio.
+Technical design notes covering the structure and integration of the portfolio's software projects.
 
-- [Global Business Intelligence architecture](global-business-intelligence-architecture.md)
-- [AI agents and Model Context Protocol](ai-agents-and-mcp.md)
-- [API and data integration](api-and-data-integration.md)
+This section explains how applications, APIs, data platforms and AI components fit together, including:
+
+- Global Business Intelligence platform architecture
+- AI agents and Model Context Protocol (MCP)
+- API design and data integration patterns
+
+Start with the [Global Business Intelligence architecture](global-business-intelligence-architecture.md).
