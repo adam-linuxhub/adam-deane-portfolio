@@ -42,6 +42,7 @@ The application itself and any personal learner information are intentionally ke
 
 ## Technical Architecture Topics
 
+- [Global Business Intelligence Architecture](architecture/global-business-intelligence-architecture.md)
 - [AI Agents and MCP](architecture/ai-agents-and-mcp.md)
 - [API and Data Integration](architecture/api-and-data-integration.md)
 
