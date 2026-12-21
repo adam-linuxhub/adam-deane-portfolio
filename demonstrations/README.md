@@ -1,12 +1,18 @@
 # Demonstrations
 
-This folder is reserved for public-facing demonstrations and supporting material.
+This folder contains public-facing demonstrations and supporting material for selected technical projects.
 
-Demonstrations should use synthetic data and must not expose:
+## Global Business Intelligence
 
-- Customer or personal information.
-- API keys, passwords, tokens or connection strings.
-- Private endpoints or infrastructure details.
-- Proprietary source code or commercially sensitive material.
+The screenshots below show two ways to interact with the GBI platform:
 
-Potential additions include architecture diagrams, redacted screenshots, short walkthroughs and example API request/response payloads using dummy data.
+- **ChatGPT + MCP:** ChatGPT uses the connected GBI MCP server to search company records and retrieve company information.
+- **Web interface:** The GBI web application searches the same database through its MCP-backed capabilities.
+
+![ChatGPT MCP integration](../images/gbi-chatgpt-mcp-demo.webp)
+
+![GBI web interface](../images/gbi-web-interface-demo.webp)
+
+The example uses synthetic demonstration data.
+
+Demonstrations should not expose customer or personal information, API keys, passwords, tokens, connection strings, private endpoints, infrastructure details, proprietary source code or commercially sensitive material.
